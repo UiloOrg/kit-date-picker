@@ -13,6 +13,8 @@ import StatesDemo from '../../examples/StatesDemo.vue';
 import SubComponentsDemo from '../../examples/SubComponentsDemo.vue';
 import TypesDemo from '../../examples/TypesDemo.vue';
 
+import CoverageDemo from './CoverageDemo.vue';
+
 const demos = {
   basic: BasicDemo,
   types: TypesDemo,
@@ -25,6 +27,7 @@ const demos = {
   sub: SubComponentsDemo,
   mobileMode: MobileModeDemo,
   events: EventsDemo,
+  coverage: CoverageDemo,
 } as const;
 
 const key = new URLSearchParams(window.location.search).get('demo') ?? 'basic';
