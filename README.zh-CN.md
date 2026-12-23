@@ -9,8 +9,6 @@
 
 [English](https://github.com/UiloOrg/kit-date-picker/blob/main/README.md) | 简体中文
 
-> 自动生成，请修改组件 `<script>` 块的 TSDoc、`src/i18n/*.json` 文案或 `package.json` 的 `uilo` 后运行 `pnpm docs:gen`。
-
 选择日期、月份、年份或季度，支持范围选择、单月范围、自定义格式、可选区间、清空、日期格插槽与触屏底部面板。
 
 - 分类：表单
