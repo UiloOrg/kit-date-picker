@@ -12,7 +12,6 @@
 选择日期、月份、年份或季度，支持范围选择、单月范围、自定义格式、可选区间、清空、日期格插槽与触屏底部面板。
 
 - 分类：表单
-- 起始版本：0.1.0
 - 仓库：[UiloOrg/kit-date-picker](https://github.com/UiloOrg/kit-date-picker)
 - 文档：[uiloorg.github.io/kit/zh-CN/components/date-picker](https://uiloorg.github.io/kit/zh-CN/components/date-picker)
 

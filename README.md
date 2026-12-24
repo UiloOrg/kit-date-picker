@@ -12,7 +12,6 @@ English | [简体中文](https://github.com/UiloOrg/kit-date-picker/blob/main/RE
 Pick a date, month, year or quarter with range selection, single-month range, custom formats, limits, clearing, a date cell slot and a touch bottom sheet.
 
 - Category: Form
-- Since: 0.1.0
 - Repository: [UiloOrg/kit-date-picker](https://github.com/UiloOrg/kit-date-picker)
 - Documentation: [uiloorg.github.io/kit/components/date-picker](https://uiloorg.github.io/kit/components/date-picker)
 
