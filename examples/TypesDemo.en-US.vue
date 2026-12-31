@@ -13,13 +13,7 @@ const quarter = ref<Date | null>(new Date(2026, 3, 1));
   <section class="demo-item">
     <h3 class="demo-item__title">Types and formats</h3>
     <div class="demo">
-      <UDatePicker
-        v-model="date"
-        type="date"
-        format="yyyy/MM/dd"
-        placeholder="Date"
-        label="Date"
-      />
+      <UDatePicker v-model="date" type="date" format="yyyy/MM/dd" placeholder="Date" label="Date" />
       <UDatePicker v-model="month" type="month" placeholder="Month" label="Month" />
       <UDatePicker v-model="year" type="year" placeholder="Year" label="Year" />
       <UDatePicker v-model="quarter" type="quarter" placeholder="Quarter" label="Quarter" />

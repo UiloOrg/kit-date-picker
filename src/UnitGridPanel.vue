@@ -347,7 +347,6 @@ const onKeydown = (event: KeyboardEvent): void => {
   stroke-width: 2;
 }
 
-
 .u-unit-grid__body {
   display: flex;
   flex-direction: column;
@@ -392,7 +391,6 @@ const onKeydown = (event: KeyboardEvent): void => {
   color: var(--uilo-color-text-disabled);
   cursor: not-allowed;
 }
-
 
 @media (hover: hover) and (pointer: fine) {
   .u-unit-grid__nav:hover {

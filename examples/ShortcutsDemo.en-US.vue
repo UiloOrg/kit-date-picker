@@ -44,7 +44,9 @@ const shortcuts = [
       placeholder="Select a date"
       label="Quick select"
     />
-    <p class="demo__hint">Shortcuts sit in the panel and a back-to-today button sits in the footer.</p>
+    <p class="demo__hint">
+      Shortcuts sit in the panel and a back-to-today button sits in the footer.
+    </p>
   </div>
 </template>
 

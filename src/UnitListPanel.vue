@@ -283,7 +283,6 @@ const stepPage = (amount: number): void => {
   stroke-width: 2;
 }
 
-
 .u-unit-list__body {
   display: flex;
   flex-direction: column;
